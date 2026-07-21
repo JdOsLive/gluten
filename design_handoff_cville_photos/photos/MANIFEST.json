@@ -1,0 +1,682 @@
+[
+ {
+  "slot": "bodos",
+  "place": "Bodo's Bagels",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://www.bodosbagels.com/",
+  "website": "https://www.bodosbagels.com/",
+  "license": null,
+  "note": "No Commons file found in searches. Three locations; the University Ave (Corner) shop is the one at 1609 University Ave."
+ },
+ {
+  "slot": "cakebloom",
+  "place": "Cake Bloom",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://cakebloom.com/",
+  "website": "https://cakebloom.com/",
+  "license": null,
+  "note": "No Commons file. Facebook: facebook.com/cakebloomcville. Moved to 120 10th St NW in Jan 2026 per search snippet."
+ },
+ {
+  "slot": "chaps",
+  "place": "Chaps Ice Cream",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://www.chapsicecream.com/",
+  "website": "https://www.chapsicecream.com/",
+  "license": null,
+  "note": "No Commons file. Downtown Mall location is 223 E Main St; second location on UVA Corner."
+ },
+ {
+  "slot": "coucou",
+  "place": "Cou Cou Rachou",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://www.coucourachou.com/",
+  "website": "https://www.coucourachou.com/",
+  "license": null,
+  "note": "No Commons file. Also has locations page at coucourachou.com/locations and online shop at bakery.coucourachou.com."
+ },
+ {
+  "slot": "grit",
+  "place": "Grit Coffee",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://gritcoffee.com/",
+  "website": "https://gritcoffee.com/",
+  "license": null,
+  "note": "No Commons file. Elliewood (UVA Corner) location page under gritcoffee.com/pages/locations. Facebook: facebook.com/gritcoffee."
+ },
+ {
+  "slot": "guajiros",
+  "place": "Guajiros Miami Eatery",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://www.guajiroscville.com/",
+  "website": "https://www.guajiroscville.com/",
+  "license": null,
+  "note": "No Commons file. Official site confirmed via multiple directory listings."
+ },
+ {
+  "slot": "mariebette",
+  "place": "MarieBette Cafe & Bakery",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "http://www.mariebette.com/",
+  "website": "http://www.mariebette.com/",
+  "license": null,
+  "note": "No Commons file. Site indexed as http (may redirect to https). Facebook: facebook.com/mariebettecafe."
+ },
+ {
+  "slot": "mudhouse",
+  "place": "Mudhouse Coffee",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://mudhouse.com/",
+  "website": "https://mudhouse.com/",
+  "license": null,
+  "note": "A search summary mentioned a possible Commons image 'Mudhouse Coffee Roasters Downtown Mall Charlottesville VA June 2008.jpg' but the file page never appeared in result titles/URLs, so not verifiable \u2014 do not use without confirming."
+ },
+ {
+  "slot": "shenjoe",
+  "place": "Shenandoah Joe",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://www.shenandoahjoe.com/",
+  "website": "https://www.shenandoahjoe.com/",
+  "license": null,
+  "note": "No Commons file. 945 Preston Ave is the roastery/main location."
+ },
+ {
+  "slot": "citymarket",
+  "place": "Charlottesville City Market",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://www.charlottesville.gov/619/Charlottesville-Farmers-Markets",
+  "website": "https://www.charlottesville.gov/619/Charlottesville-Farmers-Markets",
+  "license": null,
+  "note": "No Commons file. City-run market; charlottesvillecitymarket.com exists but is vendor-operated \u2014 its images may be better for scraping though."
+ },
+ {
+  "slot": "ixmarket",
+  "place": "Farmers Market at IX Art Park",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://marketcentral.org/",
+  "website": "https://marketcentral.org/",
+  "license": null,
+  "note": "No Commons file. Run by nonprofit Market Central (marketcentral.org); venue page also at ixartpark.org/farmers-market \u2014 either could yield a hero image."
+ },
+ {
+  "slot": "asados",
+  "place": "Al Carbon Charcoal Chicken",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://www.alcarbonva.com/home",
+  "website": "https://www.alcarbonva.com/",
+  "license": null,
+  "note": "No Commons file. Caution: current listings show 365 Merchant Walk Sq (5th St Station); no W Main St address surfaced in results \u2014 verify the W Main location still exists. Facebook: facebook.com/alcarbonchicken."
+ },
+ {
+  "slot": "asadowing",
+  "place": "Asado Wing + Taco Co.",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://asadocville.com/",
+  "website": "https://asadocville.com/",
+  "license": null,
+  "note": "No Commons file. Instagram: @asadocville. 1327 W Main St confirmed via Yelp listing."
+ },
+ {
+  "slot": "bizou",
+  "place": "Bizou",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://www.bizoudowntown.com/",
+  "website": "https://www.bizoudowntown.com/",
+  "license": null,
+  "note": "No Commons file for the restaurant itself; Commons Category:Charlottesville, Virginia Downtown Mall could have streetscape photos of the 119 W Main block."
+ },
+ {
+  "slot": "blackcow",
+  "place": "Black Cow Chophouse",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://www.blackcowchophouse.com/",
+  "website": "https://www.blackcowchophouse.com/",
+  "license": null,
+  "note": "No Commons file. Facebook: facebook.com/BlackCowChophouse."
+ },
+ {
+  "slot": "dairymarket",
+  "place": "Dairy Market",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://www.dairymarketcville.com/",
+  "website": "https://www.dairymarketcville.com/",
+  "license": null,
+  "note": "No Commons file found despite the historic 1937 Monticello Dairy building. Facebook: facebook.com/dairymarketcville."
+ },
+ {
+  "slot": "doma",
+  "place": "Doma Korean Kitchen",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://domakoreankitchen.com/",
+  "website": "https://domakoreankitchen.com/",
+  "license": null,
+  "note": "No Commons file. Address per Yelp is 701 W Main St."
+ },
+ {
+  "slot": "fig",
+  "place": "Fig Bistro",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://www.figuva.com/",
+  "website": "https://www.figuva.com/",
+  "license": null,
+  "note": "No Commons file found. Actual address is 1331 W Main St. The en.wikipedia 'Fig (restaurant)' article is a different restaurant."
+ },
+ {
+  "slot": "guadalajara",
+  "place": "Guadalajara (Mexican restaurant)",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://www.guadalajaramexicanva.com/",
+  "website": "https://www.guadalajaramexicanva.com/",
+  "license": null,
+  "note": "Official multi-location chooser page (family-founded 1988 on Market St); homepage may be a location-picker, so og:image may be generic."
+ },
+ {
+  "slot": "lazeez",
+  "place": "Lazeez Modern Indian Flair",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://www.lazeezrva.com/",
+  "website": "https://www.lazeezrva.com/",
+  "license": null,
+  "note": "No Commons file. Official site lazeezrva.com ('Lazeez Modern Indian Flair and Aahar Lounge')."
+ },
+ {
+  "slot": "luce",
+  "place": "Luce (pasta takeout)",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://www.lucepasta.com/",
+  "website": "https://www.lucepasta.com/",
+  "license": null,
+  "note": "No Commons file. Also featured on parent group page 2ndstreethospitality.com/luce."
+ },
+ {
+  "slot": "marcoluca",
+  "place": "Marco & Luca (dumplings)",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://www.marcoandluca.com/",
+  "website": "https://www.marcoandluca.com/",
+  "license": null,
+  "note": "No Commons file. Downtown Mall location is 112 W Main St."
+ },
+ {
+  "slot": "maru",
+  "place": "Maru (Korean restaurant)",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://www.marudowntown.com/",
+  "website": "https://www.marudowntown.com/",
+  "license": null,
+  "note": "No Commons file. Address per current listings is 412 E Main St (Downtown Mall), not 616 W Main St."
+ },
+ {
+  "slot": "monalisa",
+  "place": "Mona Lisa Pasta",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://www.monalisapasta.com/",
+  "website": "https://www.monalisapasta.com/",
+  "license": null,
+  "note": "No Commons file. Current listings give 921 Preston Ave (Millmont St address appears outdated)."
+ },
+ {
+  "slot": "orzo",
+  "place": "Orzo Kitchen & Wine Bar",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "http://orzokitchen.com/",
+  "website": "http://orzokitchen.com/",
+  "license": null,
+  "note": "No Commons file. Located inside Main Street Market, 416 W Main St."
+ },
+ {
+  "slot": "pinapo",
+  "place": "Pi-Napo (pizzeria)",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://pinapopizza.com/",
+  "website": "https://pinapopizza.com/",
+  "license": null,
+  "note": "No Commons file. Official site pinapopizza.com."
+ },
+ {
+  "slot": "roots",
+  "place": "Roots Natural Kitchen",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://www.rootsnaturalkitchen.com/",
+  "website": "https://www.rootsnaturalkitchen.com/",
+  "license": null,
+  "note": "No Commons file. Chain site; locations page lists the 1329 W Main St original."
+ },
+ {
+  "slot": "sticks",
+  "place": "Sticks Kebob Shop",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://www.stickskebobshop.com/",
+  "website": "https://www.stickskebobshop.com/",
+  "license": null,
+  "note": "No Commons file. Preston Ave location is 917 Preston Ave."
+ },
+ {
+  "slot": "takeitaway",
+  "place": "Take It Away Sandwich Shop",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://www.takeitawaysandwichshop.com/",
+  "website": "https://www.takeitawaysandwichshop.com/",
+  "license": null,
+  "note": "No Commons file. Also has a Square ordering site (take-it-away.square.site)."
+ },
+ {
+  "slot": "whiskeyjar",
+  "place": "The Whiskey Jar",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://www.thewhiskeyjarcville.com/",
+  "website": "https://www.thewhiskeyjarcville.com/",
+  "license": null,
+  "note": "No Commons file found for the restaurant itself."
+ },
+ {
+  "slot": "whitespot",
+  "place": "The White Spot (diner)",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://www.thespotuva.com/",
+  "website": "https://www.thespotuva.com/",
+  "license": null,
+  "note": "Caution: Commons 'File:White Spot Restaurant.JPG' is a Denver CO diner \u2014 do NOT use. thespotuva.com is the current official site for the diner at 1407 University Ave; wspot.net is a personal fan page. A Flickr photo exists (flickr.com/photos/25229906@N00/13330150505) but license unverified."
+ },
+ {
+  "slot": "zocalo",
+  "place": "Zocalo (restaurant)",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://www.zocalo-restaurant.com/",
+  "website": "https://www.zocalo-restaurant.com/",
+  "license": null,
+  "note": "No Commons file. Listings give 201 E Main St on the Downtown Mall (not 118 W Main)."
+ },
+ {
+  "slot": "firefly",
+  "place": "Firefly Restaurant & Game Room",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://fireflycville.com/",
+  "website": "https://fireflycville.com/",
+  "license": null,
+  "note": "No Commons file. Official site fireflycville.com."
+ },
+ {
+  "slot": "kardinal",
+  "place": "Kardinal Hall (beer garden)",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://kardinalhall.com/",
+  "website": "https://kardinalhall.com/",
+  "license": null,
+  "note": "No Commons file of the beer hall itself; it occupies the 1939 art-deco Coca-Cola bottling building on Preston Ave \u2014 a Commons photo may exist under 'Charlottesville Coca-Cola Bottling Works' but none was seen in results."
+ },
+ {
+  "slot": "kingfamily",
+  "place": "King Family Vineyards",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://kingfamilyvineyards.com/",
+  "website": "https://kingfamilyvineyards.com/",
+  "license": null,
+  "note": "No Commons results found. Official site confirmed via multiple listings."
+ },
+ {
+  "slot": "pippinhill",
+  "place": "Pippin Hill Farm & Vineyards",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://www.pippinhillfarm.com/",
+  "website": "https://www.pippinhillfarm.com/",
+  "license": null,
+  "note": "No Commons results. Instagram @pippinhillfarm."
+ },
+ {
+  "slot": "potters",
+  "place": "Potter's Craft Cider",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://www.potterscraftcider.com/",
+  "website": "https://www.potterscraftcider.com/",
+  "license": null,
+  "note": "Tasting room is a renovated century-old stone church; /visit page likely has good imagery."
+ },
+ {
+  "slot": "southstreet",
+  "place": "South Street Brewery",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://www.southstreetbrewery.com/",
+  "website": "https://www.southstreetbrewery.com/",
+  "license": null,
+  "note": "No Commons results. Historic 1890s H.H. Hankins warehouse building. Note: one Yelp listing shows 'CLOSED' flag; official site still live in results."
+ },
+ {
+  "slot": "starrhill",
+  "place": "Starr Hill Brewery (Dairy Market)",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://starrhill.com/charlottesville",
+  "website": "https://starrhill.com/",
+  "license": null,
+  "note": "No Commons file for the Dairy Market taproom. Dairy Market stall page: dairymarketcville.com/stalls/starr-hill."
+ },
+ {
+  "slot": "threenotchd",
+  "place": "Three Notch'd Brewing",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://threenotchdbrewing.com/pages/cville",
+  "website": "https://threenotchdbrewing.com/",
+  "license": null,
+  "note": "Charlottesville Craft Kitchen & Brewery page at /pages/cville; located adjacent to IX Art Park."
+ },
+ {
+  "slot": "veritas",
+  "place": "Veritas Vineyard & Winery",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://veritaswines.com/",
+  "website": "https://veritaswines.com/",
+  "license": null,
+  "note": "No Commons results found."
+ },
+ {
+  "slot": "ixartpark",
+  "place": "IX Art Park (murals)",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://www.ixartpark.org/",
+  "website": "https://www.ixartpark.org/",
+  "license": null,
+  "note": "Searched Commons twice, no files found. Facebook: ixartparkcharlottesville."
+ },
+ {
+  "slot": "jefferson",
+  "place": "The Jefferson Theater",
+  "source_type": "commons",
+  "commons_file": "File:Jefferson Theater (Virginia).jpg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Jefferson_Theater_(Virginia).jpg",
+  "website": "https://www.jeffersontheater.com/",
+  "license": null,
+  "note": "Also saw File:Jefferson Theater.jpg (may be the Beaumont TX theater); the (Virginia) file is unambiguous."
+ },
+ {
+  "slot": "jpj",
+  "place": "John Paul Jones Arena",
+  "source_type": "commons",
+  "commons_file": "File:John Paul Jones Arena HDR.jpg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:John_Paul_Jones_Arena_HDR.jpg",
+  "website": "https://www.johnpauljonesarena.com/",
+  "license": null,
+  "note": "Alternate: File:John Paul Jones Arena, Charlottesville, VA IMG 4232.JPG."
+ },
+ {
+  "slot": "paramount",
+  "place": "The Paramount Theater",
+  "source_type": "commons",
+  "commons_file": "File:Paramount Theater (Charlottesville, Virginia).jpg",
+  "page_url": "https://commons.wikimedia.org/wiki/Category:Paramount_Theater_(Charlottesville)",
+  "website": "https://theparamount.net/",
+  "license": null,
+  "note": "File name seen in the Commons category snippet (11 files in category, incl. 'The Paramount Theatre, Charlottesville (5867550445).jpg')."
+ },
+ {
+  "slot": "ting",
+  "place": "Ting Pavilion (amphitheater)",
+  "source_type": "commons",
+  "commons_file": "File:Sunrise Charlottesville Pavilion Downtown Mall Charlottesville VA January 2012.jpg",
+  "page_url": "https://commons.wikimedia.org/wiki/Category:Charlottesville_Pavilion",
+  "website": "https://www.tingpavilion.com/",
+  "license": null,
+  "note": "Seen in Category:Charlottesville Pavilion snippet (3280x4948 px \u2014 portrait, will be center-cropped). Venue renamed Ting Pavilion 2021."
+ },
+ {
+  "slot": "violetcrown",
+  "place": "Violet Crown Cinema",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://charlottesville.violetcrown.com/",
+  "website": "https://charlottesville.violetcrown.com/",
+  "license": null,
+  "note": "Charlottesville-specific subdomain of violetcrown.com chain site. Instagram @violetcrowncinemas."
+ },
+ {
+  "slot": "bluehole",
+  "place": "Blue Hole / Sugar Hollow swimming hole",
+  "source_type": "none",
+  "commons_file": null,
+  "page_url": null,
+  "website": null,
+  "license": null,
+  "note": "No Commons files found for Blue Hole/Sugar Hollow/Moormans River; no official website (city watershed land). Editorial refs: gohikevirginia.com/sugar-hollow-reservoir/ and outdoorsatuva.org blue-hole page."
+ },
+ {
+  "slot": "chrisgreene",
+  "place": "Chris Greene Lake (beach)",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://www.albemarle.org/Home/Components/FacilityDirectory/FacilityDirectory/52/360",
+  "website": "https://www.albemarle.org/Home/Components/FacilityDirectory/FacilityDirectory/52/360",
+  "license": null,
+  "note": "No Commons files found. Official page is Albemarle County Parks facility directory entry; og:image may be a generic county banner \u2014 inspect result."
+ },
+ {
+  "slot": "historicwalk",
+  "place": "Charlottesville Downtown Mall / Court Square",
+  "source_type": "commons",
+  "commons_file": "File:Downtown Mall, Charlottesville, Virginia (5867535213).jpg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Downtown_Mall,_Charlottesville,_Virginia_(5867535213).jpg",
+  "website": "https://downtowncville.com/",
+  "license": null,
+  "note": "Photo by Alex Proimos (Flickr upload, 2011); likely CC BY 2.0 but license string not seen. Category:Charlottesville, Virginia Downtown Mall has 25 files."
+ },
+ {
+  "slot": "ohill",
+  "place": "Observatory Hill trails, UVA",
+  "source_type": "commons",
+  "commons_file": "File:Leander McCormick Observatory.jpg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Leander_McCormick_Observatory.jpg",
+  "website": null,
+  "license": "CC-BY-2.0",
+  "note": "No trail photos on Commons; this shows the historic McCormick Observatory at the summit of O-Hill \u2014 closest available image, caption accordingly."
+ },
+ {
+  "slot": "riverview",
+  "place": "Rivanna River / Riverview Park",
+  "source_type": "commons",
+  "commons_file": "File:View of the Rivanna River from US 250 in Pantops.jpg",
+  "page_url": "https://commons.wikimedia.org/wiki/Category:Rivanna_River",
+  "website": "https://www.charlottesville.gov/facilities/facility/details/Riverview-Park-61",
+  "license": null,
+  "note": "No Commons photo of Riverview Park itself; this file (Category:Rivanna River, 4128x6192 \u2014 portrait, will crop) shows the Rivanna at Pantops, adjacent to the park. Old 'Riverview Park' Commons hits are a demolished Chicago amusement park \u2014 do not use."
+ },
+ {
+  "slot": "rivannatrail",
+  "place": "Rivanna Trail",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://www.rivannatrails.org/",
+  "website": "https://www.rivannatrails.org/",
+  "license": null,
+  "note": "No Commons file found. Official Rivanna Trails Foundation site; photo albums at rivannatrails.org/Photos."
+ },
+ {
+  "slot": "saunders",
+  "place": "Saunders-Monticello Trail (boardwalk)",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://www.monticello.org/visit/the-saunders-monticello-trail/",
+  "website": "https://www.monticello.org/visit/the-saunders-monticello-trail/",
+  "license": null,
+  "note": "No Commons file for the trail/Kemper Park. Official page on monticello.org; its og:image is likely the boardwalk hero."
+ },
+ {
+  "slot": "carters",
+  "place": "Carter Mountain Orchard",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://chilesfamilyorchards.com/carter-mountain-orchard/",
+  "website": "https://chilesfamilyorchards.com/carter-mountain-orchard/",
+  "license": null,
+  "note": "No Commons file found. Official site is under the Chiles Family Orchards domain; this is the Carter Mountain landing page."
+ },
+ {
+  "slot": "chiles",
+  "place": "Chiles Peach Orchard",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://chilesfamilyorchards.com/chiles-peach-orchard/",
+  "website": "https://chilesfamilyorchards.com/chiles-peach-orchard/",
+  "license": null,
+  "note": "No Commons file found. Facebook: facebook.com/ChilesPeachOrchard."
+ },
+ {
+  "slot": "crozet",
+  "place": "Downtown Crozet, Virginia",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://downtowncrozetinitiative.com/history",
+  "website": "https://downtowncrozetinitiative.com/",
+  "license": null,
+  "note": "Commons Category:Crozet, Virginia exists (25 files) but no clear downtown streetscape seen (only train/level-crossing shots). Downtown Crozet Initiative site is the best hero-image source; fallback: commons.wikimedia.org/wiki/Category:Crozet,_Virginia."
+ },
+ {
+  "slot": "montpelier",
+  "place": "James Madison's Montpelier",
+  "source_type": "commons",
+  "commons_file": "File:James Madison's Montpelier.jpg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:James_Madison's_Montpelier.jpg",
+  "website": "https://www.montpelier.org/",
+  "license": "CC BY-SA 4.0",
+  "note": "License stated in search snippet. Backup: Category:Montpelier (James Madison home), 151 files."
+ },
+ {
+  "slot": "highland",
+  "place": "James Monroe's Highland",
+  "source_type": "commons",
+  "commons_file": "File:AshLawnHighland.jpg",
+  "page_url": "https://www.wikidata.org/wiki/Q4804414",
+  "website": "https://highland.org/",
+  "license": null,
+  "note": "1408x1056; the Wikidata/Wikipedia image for Highland, house exterior. Backup category: Category:Highland (James Monroe house), 31 files."
+ },
+ {
+  "slot": "monticello",
+  "place": "Monticello (Thomas Jefferson's house)",
+  "source_type": "commons",
+  "commons_file": "File:Thomas Jefferson's Monticello.JPG",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Thomas_Jefferson's_Monticello.JPG",
+  "website": "https://www.monticello.org/",
+  "license": null,
+  "note": "Commons featured picture (Sept 2016), west-front exterior. Alternatives: 'File:Monticello 2010-10-29.jpg', 'File:Thomas Jefferson's Monticello (cropped).JPG'."
+ },
+ {
+  "slot": "shenandoah",
+  "place": "Shenandoah National Park / Humpback Rocks",
+  "source_type": "commons",
+  "commons_file": "File:View from Humpback Rock -01- (9720039406).jpg",
+  "page_url": "https://www.wikidata.org/wiki/Q5941237",
+  "website": "https://home.nps.gov/blri/planyourvisit/humpback-rocks-mp-5-8.htm",
+  "license": null,
+  "note": "3648x2736 summit-view landscape; the Wikidata image for Humpback Rock. Note Humpback Rocks is technically on the Blue Ridge Parkway just south of Shenandoah NP."
+ },
+ {
+  "slot": "integralyoga",
+  "place": "Integral Yoga Natural Foods",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://www.iyfoods.com/",
+  "website": "https://www.iyfoods.com/",
+  "license": null,
+  "note": "Official site confirmed (iyfoods.com), 923 Preston Ave."
+ },
+ {
+  "slot": "ndstudio",
+  "place": "ND Hair Studio",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://nd-hair-studio-hair-salon.business.site/",
+  "website": "https://nd-hair-studio-hair-salon.business.site/",
+  "license": null,
+  "note": "Only web presence is a Google Business site (may have weak/no og:image). Booking page with photos: fresha.com/lvp/nd-hair-studio-angus-road-charlottesville-a2GYG5. Treat as near-none if og:image extraction fails."
+ },
+ {
+  "slot": "purvelo",
+  "place": "Purvelo (cycle studio)",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://purvelocycle.com/about-us/",
+  "website": "https://purvelocycle.com/",
+  "license": null,
+  "note": "Official domain confirmed. Note: search results give the Charlottesville address as 1000 West Main St (not 214 W Water St \u2014 may have moved)."
+ },
+ {
+  "slot": "salutethesun",
+  "place": "Salute the Sun Yoga",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://www.salutethesunyoga.com/",
+  "website": "https://www.salutethesunyoga.com/",
+  "license": null,
+  "note": "Official site confirmed; 2125 Ivy Square Suite 8, next to Foods of All Nations."
+ },
+ {
+  "slot": "solidcore",
+  "place": "[solidcore] pilates (Stonefield)",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://solidcore.co/studios/charlottesville",
+  "website": "https://solidcore.co/studios/charlottesville",
+  "license": null,
+  "note": "Official studio page; 2075 Bond St Suite 140, Shops at Stonefield. Mall directory fallback: shopsatstonefield.com/directory/solidcore/."
+ },
+ {
+  "slot": "studio108",
+  "place": "Studio 108 (hair salon)",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://www.studio108cville.com/",
+  "website": "https://www.studio108cville.com/",
+  "license": null,
+  "note": "Official site confirmed (studio108cville.com)."
+ },
+ {
+  "slot": "uvagyms",
+  "place": "UVA Aquatic & Fitness Center",
+  "source_type": "website",
+  "commons_file": null,
+  "page_url": "https://rec.virginia.edu/facility/aquatic-fitness-center",
+  "website": "https://rec.virginia.edu/facility/aquatic-fitness-center",
+  "license": null,
+  "note": "No Commons file. Official UVA Recreation facility page; alternative photo source: virginiasports.com/aquatic-and-fitness-center."
+ }
+]
